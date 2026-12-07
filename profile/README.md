@@ -12,6 +12,8 @@
   <br>
   
   # ViteAuto
+
+  Automate your build. Ship faster.
   
   ### [_Get involved!_]()
 </div>
