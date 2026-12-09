@@ -13,7 +13,7 @@
   
   # ViteAuto
 
-  Automate your build. Ship faster.
+  Advanced frontend tooling. It's fast!
   
   ### [_Get involved!_]()
 </div>
